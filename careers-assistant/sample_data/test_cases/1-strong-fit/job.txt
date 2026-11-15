@@ -1,0 +1,21 @@
+Junior Data Analyst - Sunbird Logistics (Accra, on-site)
+
+About us
+Sunbird Logistics moves goods across West Africa. Our small analytics team helps operations managers make faster decisions with data.
+
+What you will do
+- Build and maintain dashboards for operations and finance teams
+- Write SQL queries to extract and clean data from our databases
+- Automate recurring reports using Python
+- Present insights clearly to non-technical colleagues
+
+Requirements
+- Degree in Statistics, Mathematics, Computer Science or a related field
+- Strong SQL and Excel skills
+- Experience with a BI tool such as Power BI or Tableau
+- Basic Python (pandas)
+- Clear communication skills
+
+Nice to have
+- Internship or 1+ year of analytics experience
+- Power BI certification

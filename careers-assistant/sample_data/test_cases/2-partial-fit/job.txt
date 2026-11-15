@@ -1,0 +1,22 @@
+DevOps Engineer - CloudBridge Technologies (Remote, Africa)
+
+Role
+Own our CI/CD pipelines and cloud infrastructure for a fast-growing SaaS product.
+
+Responsibilities
+- Build and maintain CI/CD pipelines (GitHub Actions or Jenkins)
+- Manage infrastructure as code with Terraform
+- Run containerised workloads on Kubernetes
+- Monitor systems with Prometheus and Grafana, and respond to incidents
+- Improve security and cost efficiency on AWS
+
+Requirements
+- 2+ years of DevOps or cloud engineering experience
+- Strong Linux and Bash skills
+- Hands-on Terraform and Kubernetes
+- Experience with CI/CD tools
+- AWS certification (Solutions Architect Associate or similar)
+
+Nice to have
+- Python scripting
+- Experience with on-call rotations

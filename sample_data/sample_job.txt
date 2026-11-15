@@ -1,0 +1,21 @@
+Junior Cloud Security Analyst - Northwind Cloud (Accra, hybrid)
+
+About the role
+Join our security team to help monitor and protect customer workloads on AWS.
+
+Responsibilities
+- Monitor alerts and triage security events
+- Help maintain IAM policies and security groups
+- Write small Python scripts to automate reports
+- Document incidents and escalate when needed
+
+Requirements
+- Degree or final-year student in IT, Computer Science or similar
+- Working knowledge of Python and Linux
+- Understanding of networking fundamentals (TCP/IP, VLANs, firewalls)
+- Familiarity with AWS or another cloud platform
+- Good written communication
+
+Nice to have
+- Security certification (Security+, Google Cybersecurity, etc.)
+- Experience with SIEM tools

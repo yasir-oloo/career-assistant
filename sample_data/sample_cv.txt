@@ -1,0 +1,19 @@
+Ama Mensah
+Accra, Ghana | ama.mensah@example.com
+
+SUMMARY
+Final-year IT student building skills in cloud computing and cybersecurity. Comfortable with Python, Linux and basic networking.
+
+EDUCATION
+BSc Information Technology, Example University (expected 2027)
+
+PROJECTS
+- Campus network simulation: designed VLANs, OSPF routing, DHCP and ACLs in Cisco Packet Tracer.
+- Crop yield prediction: group machine learning project using regression and clustering in Python.
+- Barbershop landing page: responsive HTML/CSS/JavaScript site for a local business.
+
+SKILLS
+Python, Linux, Git/GitHub, Cisco Packet Tracer, HTML/CSS, basic AWS (EC2, S3)
+
+CERTIFICATES
+Google Cybersecurity Professional Certificate (in progress)

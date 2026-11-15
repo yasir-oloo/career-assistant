@@ -1,0 +1,25 @@
+Kwame Asante
+Accra, Ghana | kwame.asante@example.com | linkedin.com/in/kwame-asante-example
+
+PROFILE
+BSc Statistics graduate (2025) with one year of internship experience turning messy sales data into weekly dashboards. Strong in SQL, Python and Power BI.
+
+EXPERIENCE
+Data Analyst Intern, Sunrise Retail Ltd, Accra (Jan 2025 - Dec 2025)
+- Built 6 Power BI dashboards used by store managers to track daily sales and stock levels
+- Wrote SQL queries on a PostgreSQL database to clean and join 4 data sources
+- Automated a weekly sales report with Python (pandas), saving about 5 hours per week
+- Presented monthly findings to a team of 12 non-technical staff
+
+EDUCATION
+BSc Statistics, University of Ghana (2021 - 2025), Second Class Upper
+
+PROJECTS
+- Customer churn analysis in Python (pandas, scikit-learn) for a telecom dataset
+- Public health dashboard in Power BI using Ghana Health Service open data
+
+SKILLS
+SQL, Python (pandas, matplotlib), Power BI, Excel (pivot tables, Power Query), data cleaning, storytelling with data
+
+CERTIFICATES
+Microsoft Power BI Data Analyst Associate

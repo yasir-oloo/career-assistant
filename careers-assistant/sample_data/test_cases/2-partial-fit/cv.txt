@@ -1,0 +1,20 @@
+Efua Boateng
+Kumasi, Ghana | efua.boateng@example.com
+
+PROFILE
+Final-year Computer Science student interested in DevOps and cloud infrastructure. Learning by building projects and home labs.
+
+EDUCATION
+BSc Computer Science, KNUST (expected July 2027)
+
+PROJECTS
+- Deployed a Flask blog to an AWS EC2 instance with Nginx and a basic security group
+- Wrote a Bash script that backs up a Linux folder to an S3 bucket every night using cron
+- Containerised a small Python API with Docker (local only, no registry)
+- Group project: Java student records system with MySQL
+
+SKILLS
+Linux, Bash, Python, Git/GitHub, Docker (beginner), AWS EC2 and S3 (beginner), MySQL
+
+CERTIFICATES
+AWS Cloud Practitioner (in progress)

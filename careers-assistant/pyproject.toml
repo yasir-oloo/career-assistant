@@ -1,0 +1,14 @@
+[project]
+name = "careers-assistant"
+version = "0.1.0"
+description = "AI careers assistant: CV-to-job fit analysis, cover letters, interview prep and company research (LangChain + Gemini + Streamlit)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit",
+    "langchain",
+    "langchain-google-genai",
+    "langchain-tavily",
+    "python-dotenv",
+    "pydantic",
+]

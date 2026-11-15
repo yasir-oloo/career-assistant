@@ -1,0 +1,16 @@
+Senior Backend Engineer - FinEdge Africa (Accra, hybrid)
+
+We are hiring a Senior Backend Engineer to design and scale the payment services behind our mobile money platform.
+
+Responsibilities
+- Design and build high-throughput REST and gRPC services in Go or Java
+- Own database design and performance tuning (PostgreSQL, Redis)
+- Lead code reviews and mentor junior engineers
+- Improve reliability, observability and security of payment flows
+
+Requirements
+- 6+ years of professional backend software engineering experience
+- Strong knowledge of distributed systems and microservices
+- Experience with Kafka or similar message queues
+- Experience in fintech or payments
+- BSc in Computer Science or equivalent experience
